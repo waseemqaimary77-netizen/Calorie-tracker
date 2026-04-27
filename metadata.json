@@ -1,0 +1,9 @@
+{
+  "name": "Copy of صحتك (Sehatak)",
+  "description": "تطبيق ذكي لحساب السعرات الحرارية، تحليل الطعام بالصور، ومتابعة الصحة والرياضة.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
